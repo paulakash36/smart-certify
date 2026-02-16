@@ -1,0 +1,14 @@
+C:\src\SmartCertify\SmartCertify.Domain\bin\Debug\net9.0\SmartCertify.Domain.deps.json
+C:\src\SmartCertify\SmartCertify.Domain\bin\Debug\net9.0\SmartCertify.Domain.dll
+C:\src\SmartCertify\SmartCertify.Domain\bin\Debug\net9.0\SmartCertify.Domain.pdb
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.AssemblyInfoInputs.cache
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.AssemblyInfo.cs
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.csproj.CoreCompileInputs.cache
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.dll
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\refint\SmartCertify.Domain.dll
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.pdb
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\ref\SmartCertify.Domain.dll
+C:\src\SmartCertify\SmartCertify.Domain\bin\Debug\net9.0\SmartCertify.Domain.runtimeconfig.json
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.csproj.AssemblyReference.cache
+C:\src\SmartCertify\SmartCertify.Domain\obj\Debug\net9.0\SmartCertify.Domain.genruntimeconfig.cache
